@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VERDIA, la nature chez vous</title>
-<meta name="description" content="Jardins et extérieurs en Guadeloupe. Réservez votre visite offerte, téléchargez nos guides gratuits.">
+<meta name="description" content="Votre jardin, dessiné pour durer. Du plan au jardin, ici en Guadeloupe.">
 <meta property="og:title" content="VERDIA, la nature chez vous">
-<meta property="og:description" content="Jardins et extérieurs en Guadeloupe. Visite offerte et guides gratuits.">
-<meta property="og:image" content="https://verdia-paysage.github.io/img/allee.jpg">
+<meta property="og:description" content="Votre jardin, dessiné pour durer.">
+<meta property="og:image" content="https://verdia-paysage.github.io/img/plan.jpg">
 <meta name="theme-color" content="#0A3436">
 <link rel="icon" href="img/symbole.png">
 <style>
@@ -17,160 +17,126 @@
 @font-face{font-family:Nunito;font-weight:700;src:url(fonts/nunito-sans-latin-700-normal.woff2);font-display:swap}
 :root{--nuit:#0A3436;--lagon:#0D777D;--ecume:#D4ECED;--or:#C9A66B;--terre:#CC5D1D;--ciel:#A4D4E2;--mousse:#6E9B7B}
 *{box-sizing:border-box}
-html{background:var(--nuit);-webkit-text-size-adjust:100%}
-body{margin:0;color:#fff;font:16px/1.5 Nunito,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+html{background:radial-gradient(120% 80% at 50% 0%,#0F5E62 0%,var(--nuit) 55%,#061F21 100%) fixed;-webkit-text-size-adjust:100%}
+body{margin:0;font:17px/1.6 Nunito,system-ui,sans-serif;color:var(--nuit);-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
-a:focus-visible,button:focus-visible{outline:3px solid var(--or);outline-offset:3px}
-.page{max-width:520px;margin:0 auto;background:var(--nuit);overflow:hidden}
-h2{font:400 31px/1.12 Bodoni,Georgia,serif;margin:0;text-wrap:balance}
+a:focus-visible{outline:3px solid var(--terre);outline-offset:4px}
+.page{max-width:520px;margin:0 auto;background:#FDFCF8;overflow:hidden;box-shadow:0 40px 90px -30px rgba(0,0,0,.6),0 0 0 1px rgba(201,166,107,.25)}
+@media (min-width:560px){.page{border-radius:28px}}
+h2::before{content:"";display:block;width:34px;height:2px;background:linear-gradient(90deg,var(--or),#E8D3A8);margin-bottom:16px}
+.quiz h2::before{background:linear-gradient(90deg,#E8D3A8,#fff)}
+h1,h2,h3{font-family:Bodoni,Georgia,serif;font-weight:400;margin:0;text-wrap:balance}
+h2{font-size:36px;line-height:1.1}
+p{margin:0;text-wrap:pretty}
 .stripe{display:flex;height:6px}.stripe i{flex:1}
 
-/* L'entrée : l'allée de galets, le logo, et le chemin mène au rendez-vous */
-.hero{position:relative;height:600px;background:url(img/allee-haut.jpg) 50% 100%/cover}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,38,40,.86) 0%,rgba(6,38,40,.62) 34%,rgba(6,38,40,.05) 62%,rgba(10,52,54,.2) 80%,var(--nuit) 100%)}
-.hero img{position:relative;width:212px;margin:0 auto;padding-top:58px}
-.rdv{position:relative;z-index:1;margin:-132px 20px 0;background:#fff;color:var(--nuit);border-radius:4px 44px 4px 4px;padding:26px 24px 22px}
-.rdv h2{font-size:33px}
-.projet{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0 6px}
-.projet button{appearance:none;font:700 15px/1.25 Nunito,sans-serif;color:var(--nuit);background:#fff;border:1.5px solid #a9c9ca;border-radius:12px;min-height:50px;padding:8px 10px;cursor:pointer;transition:background .15s,color .15s}
-.projet button:first-child{grid-column:1/3}
-.projet button:hover{border-color:var(--lagon)}
-.projet button[aria-pressed=true]{background:var(--nuit);border-color:var(--nuit);color:#fff}
-.choix{display:grid;grid-template-columns:34px 1fr;gap:14px;padding:20px 0;border-bottom:1px solid #cfe0e0}
-.choix:first-of-type{margin-top:6px}
-.choix:last-child{border:0;padding-bottom:4px}
-.choix svg{width:34px;height:34px;fill:none;stroke:var(--terre);stroke-width:1.4;stroke-linejoin:round}
-.choix b{display:block;font-size:18px;line-height:1.3}
-.choix small{display:block;font-size:15px;color:#3d5f61;margin:2px 0 14px}
-.choix i{font-style:normal;font-size:12px;opacity:.85;display:block;margin-top:1px}
-.choix em{display:flex;align-items:center;justify-content:center;min-height:52px;margin-left:-48px;border-radius:26px;background:var(--lagon);color:#fff;font-style:normal;font-weight:700;font-size:17px;transition:background .2s}
-.choix:hover em{background:var(--nuit)}
+/* Ouverture */
+.hero{position:relative;background:radial-gradient(90% 60% at 50% 0%,#FFFFFF 0%,#F6F3EC 55%,#E8E2D4 100%);color:#0A4144;text-align:center;padding:40px 0 66px}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.55) 45%,rgba(255,255,255,0) 60%);mix-blend-mode:soft-light}
+.hero h1::after{content:"";display:block;width:60px;height:1px;margin:18px auto 0;background:linear-gradient(90deg,transparent,var(--or),transparent)}
+.hero img.logo{width:158px;margin:0 auto}
+.hero h1{font-size:38px;line-height:1.08;margin-top:24px}
+.hero h1 em{display:block}
+.hero p{font-size:17px;margin-top:10px}
+.hero .plan{width:100%;margin-top:26px;filter:saturate(1.05) contrast(1.03)}
 
-section{padding:56px 20px 0}
-section>p{margin:8px 0 22px;color:var(--ecume)}
+/* Présentation : remonte sur le plan et invite à descendre */
+.nous{position:relative;margin-top:-40px;background:#fff;box-shadow:0 -14px 30px -22px rgba(6,38,40,.5);border-radius:0 56px 0 0;padding:44px 26px 58px}
+.nous p{margin:16px 0 26px;font-size:18px}
 
-/* Le mois au jardin */
-.mois{position:relative;margin-top:64px;padding:44px 0 40px;background:var(--ecume);color:var(--nuit)}
-.mois .sym{position:absolute;right:-46px;top:-58px;width:190px;opacity:.6}
-.mois .in{position:relative;padding:0 24px}
-.mois .nom{font:italic 400 62px/1 Bodoni,Georgia,serif;margin:4px 0 12px}
-.mois .saison{display:inline-block;background:var(--nuit);color:#fff;border-radius:20px;padding:4px 14px;font-size:14px;font-weight:700}
-.mois .conseil{font-size:18px;line-height:1.55;margin:16px 0 22px;min-height:84px}
-.frise{display:grid;grid-template-columns:repeat(12,1fr);padding:0 16px;margin-bottom:24px}
-.frise button{appearance:none;border:0;background:none;color:#2d5658;font:700 14px/1 Nunito,sans-serif;padding:14px 0 10px;min-height:44px;cursor:pointer;border-bottom:5px solid var(--c)}
-.frise button[aria-pressed=true]{background:var(--nuit);color:#fff}
-.lien{font-weight:700;color:#08585d;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.go{display:inline-flex;align-items:center;gap:14px;font-weight:700}
+.rond{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:linear-gradient(145deg,#139CA3 0%,var(--lagon) 45%,#0A5A5F 100%);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -2px 4px rgba(0,0,0,.18),0 8px 18px -8px rgba(13,119,125,.7);transition:background .2s,transform .2s,box-shadow .2s}
+.rond svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+a:hover .rond{background:var(--nuit);transform:translateX(4px)}
 
-/* Les guides */
-.guide{display:grid;grid-template-columns:128px 1fr;gap:20px;align-items:center;padding:20px 0}
-.guide+.guide{border-top:1px solid rgba(212,236,237,.22)}
-.guide img{width:128px;box-shadow:7px 7px 0 var(--c)}
-.guide h3{font:400 23px/1.15 Bodoni,Georgia,serif;margin:0 0 6px}
-.guide p{margin:0 0 12px;font-size:15px;color:var(--ecume)}
-.guide em{font-style:normal;font-weight:700;border-bottom:2px solid var(--or);padding-bottom:2px}
+.note{padding:0 26px 26px;font-size:12px;color:#56777a}
 
-/* Le questionnaire */
-.quiz{position:relative;display:block;margin:36px 20px 0;border-radius:4px 4px 4px 44px;overflow:hidden;padding:150px 24px 26px;background:url(img/aloes.jpg) 40% 12%/cover}
-.quiz::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,38,40,.05),rgba(6,38,40,.93) 66%)}
+/* Guides */
+.guides{background:linear-gradient(180deg,#E3F2F2 0%,var(--ecume) 60%,#C6E3E4 100%);padding:56px 26px 60px;border-top:1px solid rgba(201,166,107,.35)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.duo a{display:flex;flex-direction:column}
+.duo img{width:100%;border-radius:4px;box-shadow:0 24px 40px -18px rgba(6,38,40,.7),0 0 0 1px rgba(255,255,255,.6);transition:transform .3s}
+.duo a:hover img{transform:translateY(-4px) rotate(-1deg)}
+.duo h3{font-size:21px;line-height:1.18;margin:18px 0 12px}
+.duo .go{margin-top:auto;font-size:15.5px;gap:10px}
+.duo .rond{width:38px;height:38px}.duo .rond svg{width:17px;height:17px}
+
+/* Questionnaire */
+.quiz{position:relative;display:block;color:#fff;padding:230px 26px 48px;background:url(img/aloes.jpg) 38% 0/cover}
+.quiz::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,38,40,0) 20%,rgba(6,38,40,.92) 74%)}
 .quiz>*{position:relative}
-.quiz p{margin:8px 0 18px;color:var(--ecume)}
-.quiz span{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:26px;background:#fff;color:var(--nuit);font-weight:700}
+.quiz p{margin:10px 0 24px}
+.quiz .rond{background:#fff;color:var(--nuit)}
+.quiz:hover .rond{background:var(--ecume)}
 
-/* Contact */
-.contact{list-style:none;margin:18px 0 0;padding:0}
-.contact a{display:flex;align-items:center;gap:16px;min-height:72px;border-top:1px solid rgba(212,236,237,.22)}
-.contact li:last-child a{border-bottom:1px solid rgba(212,236,237,.22)}
-.contact svg{flex:none;width:26px;height:26px;fill:none;stroke:var(--or);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.contact b{display:block}.contact small{display:block;font-size:14px;color:var(--ecume)}
-footer{padding:44px 24px 40px;text-align:center;font-size:14px;color:var(--ecume)}
-footer img{width:52px;margin:0 auto 14px}
-footer p{margin:0}
+/* Rendez-vous */
+.rdv{padding:60px 26px 36px}
+.ligne{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;padding:26px 0;border-bottom:1px solid #c9dcdc}
+.rdv h2{margin-bottom:10px}
+.ligne h3{font-size:27px;line-height:1.15}
+.ligne p{font-size:16px;color:#3d5f61;margin-top:4px}
+.ligne small{display:block;font-size:12.5px;color:#56777a}
+.ligne .rond{width:56px;height:56px;background:linear-gradient(145deg,#E07A3F 0%,var(--terre) 50%,#A9481A 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -2px 4px rgba(0,0,0,.18),0 8px 18px -8px rgba(204,93,29,.7)}
+.ligne:last-child{border:0}
+.mail .rond{background:linear-gradient(145deg,#139CA3 0%,var(--lagon) 45%,#0A5A5F 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -2px 4px rgba(0,0,0,.18),0 8px 18px -8px rgba(13,119,125,.7)}
+.signe{display:flex;flex-direction:column;align-items:center;gap:10px;padding:10px 26px 34px;text-align:center}
+.signe img{width:44px;opacity:.9}
+.signe span{font-family:Bodoni,Georgia,serif;font-style:italic;font-size:17px;color:#3d5f61}
+.ligne:hover .rond{background:var(--nuit)}
+
 @media (min-width:560px){body{padding:32px 0}}
+@media (max-width:350px){.hero h1{font-size:32px}.duo{gap:14px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="f" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol></svg>
 <div class="page">
   <div class="stripe" aria-hidden="true"><i style="background:var(--ciel)"></i><i style="background:var(--mousse)"></i><i style="background:var(--or)"></i></div>
-  <header class="hero"><h1 style="margin:0;font-size:0"><img src="img/logo-blanc.png" alt="VERDIA, la nature chez vous" width="640" height="503"></h1></header>
+  <header class="hero">
+    <img class="logo" src="img/logo-couleur.png" alt="VERDIA, la nature chez vous">
+    <h1>Votre jardin, <em>dessiné pour durer.</em></h1>
+    <p>Du plan au jardin, ici en Guadeloupe.</p>
+    <img class="plan" src="img/plan.jpg" width="1280" height="887" alt="Exemple de plan de jardin vu du dessus : terrasse et pergola, allée en pas japonais, carbet et massifs tropicaux">
+  </header>
   <main>
-    <div class="rdv">
-      <h2 id="q">Quel est votre projet ?</h2>
-      <div class="projet" id="projet" role="group" aria-labelledby="q">
-        <button type="button" data-n="1">Jardin complet, avec la 3D</button>
-        <button type="button" data-n="2">Massifs tropicaux</button>
-        <button type="button" data-n="3">Espace détente</button>
-        <button type="button" data-n="4">Allées, gravier</button>
-        <button type="button" data-n="5">Autre projet</button>
-      </div>
-      <a class="choix" data-app="rendez-vous?type=visite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg><span><b>Une visite chez vous, offerte</b><small>Avec Christopher, notre concepteur <i>45 min</i></small><em>Réserver ma visite</em></span></a>
-      <a class="choix" data-app="rendez-vous?type=appel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h3l1.500 5-2 1.500a12 12 0 0 0 6 6l1.500-2 5 1.500v3a2 2 0 0 1-2.200 2A17 17 0 0 1 4 5.200 2 2 0 0 1 6 3z"/></svg><span><b>Un appel, offert aussi</b><small>Pour savoir par où commencer <i>15 min</i></small><em>Réserver mon appel</em></span></a>
-    </div>
+    <section class="nous">
+      <h2>Bienvenue chez Verdia</h2>
+      <p>Nous dessinons des jardins et des espaces verts pensés pour notre climat : le soleil, le vent, le sel et le carême. Et nous aimons expliquer nos choix.</p>
+      <a class="go" target="_blank" rel="noopener" href="https://verdia-paysage.com"><span class="rond"><svg><use href="#f"/></svg></span>Découvrir Verdia</a>
+    </section>
 
-    <div class="mois">
-      <img class="sym" src="img/symbole.png" alt="">
-      <div class="in" aria-live="polite">
-        <span class="saison" id="saison">Carême</span>
-        <h2 class="nom" id="nom">Janvier</h2>
-        <p class="conseil" id="conseil">Paillez les massifs (8 à 10 cm) avant la saison sèche. Dernières plantations, en arrosant bien.</p>
-      </div>
-      <div class="frise" id="frise" role="group" aria-label="Choisir un mois"></div>
-      <div class="in"><a class="lien" data-app="?guide=calendrier">Recevoir les 12 mois, à garder toute l'année</a></div>
-    </div>
-
-    <section>
+    <section class="guides">
       <h2>Nos guides, offerts</h2>
-      <a class="guide" style="--c:var(--mousse)" data-app="?guide=calendrier"><img src="img/guide-calendrier.jpg" alt="" width="420" height="594" loading="lazy"><span><h3>Votre jardin mois par mois</h3><p>Carême, hivernage, cyclones : quoi faire, et quand.</p><em>Recevoir le guide</em></span></a>
-      <a class="guide" style="--c:var(--or)" data-app="?guide=checklist"><img src="img/guide-checklist.jpg" alt="" width="420" height="594" loading="lazy"><span><h3>Avant d'aménager votre jardin</h3><p>7 questions à vous poser avant de vous lancer.</p><em>Recevoir le guide</em></span></a>
+      <div class="duo">
+        <a data-app="?guide=calendrier"><img src="img/guide-calendrier.jpg" alt="" width="420" height="594"><h3>Votre jardin mois par mois</h3><span class="go"><span class="rond"><svg><use href="#f"/></svg></span>Recevoir</span></a>
+        <a data-app="?guide=checklist"><img src="img/guide-checklist.jpg" alt="" width="420" height="594"><h3>Avant d’aménager votre jardin</h3><span class="go"><span class="rond"><svg><use href="#f"/></svg></span>Recevoir</span></a>
+      </div>
     </section>
 
     <a class="quiz" data-app="questionnaire">
       <h2>Votre jardin en 2 minutes</h2>
-      <p>Quelques questions, et on vous dit par où commencer.</p>
-      <span>Faire le questionnaire</span>
+      <p>Cinq questions, et on vous dit par où commencer.</p>
+      <span class="go"><span class="rond"><svg><use href="#f"/></svg></span>Commencer</span>
     </a>
 
-    <section>
-      <h2>Nous écrire, nous suivre</h2>
-      <ul class="contact">
-        <li><a target="_blank" rel="noopener" href="https://ig.me/m/verdia_landscape"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg><span><b>Message Instagram</b><small>Écrivez-nous « JARDIN »</small></span></a></li>
-        <li><a target="_blank" rel="noopener" href="https://www.instagram.com/verdia_landscape/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><path d="M16.6 7.4h.01"/></svg><span><b>@verdia_landscape</b><small>Plantes, conseils et chantiers</small></span></a></li>
-        <li><a target="_blank" rel="noopener" href="https://verdia-paysage.com"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c3 3 3 13 0 16M12 4c-3 3-3 13 0 16"/></svg><span><b>verdia-paysage.com</b><small>Le bureau d'études et nos expertises</small></span></a></li>
-        <li><a href="mailto:gestion.verdia@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg><span><b>gestion.verdia@gmail.com</b><small>Pour un plan, une photo, une question</small></span></a></li>
-      </ul>
+    <section class="rdv">
+      <h2>Prendre rendez-vous</h2>
+      <a class="ligne" data-app="rendez-vous?type=visite"><span><h3>Une visite chez vous</h3><p>Offerte</p><small>45 min</small></span><span class="rond"><svg><use href="#f"/></svg></span></a>
+      <a class="ligne" data-app="rendez-vous?type=appel"><span><h3>Un appel</h3><p>Offert aussi</p><small>15 min</small></span><span class="rond"><svg><use href="#f"/></svg></span></a>
+      <a class="ligne mail" href="mailto:gestion.verdia@gmail.com"><span><h3>Nous écrire</h3><p>gestion.verdia@gmail.com</p></span><span class="rond"><svg><use href="#f"/></svg></span></a>
     </section>
+
+    <div class="signe"><img src="img/symbole.png" alt=""><span>La nature, chez vous.</span></div>
+    <p class="note">Plan d’illustration, généré par IA</p>
   </main>
-  <footer><img src="img/symbole.png" alt=""><p>VERDIA, jardins et extérieurs en Guadeloupe</p></footer>
 </div>
 <script>
 // Adresse de l'appli VERDIA et origine du visiteur. Pour une campagne : ajouter ?src=cp26-001 à l'adresse de cette page.
 const APP='https://verdia-guides-offerts-4ca61519.base44.app/';
 const src=(new URLSearchParams(location.search).get('src')||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40)||'bio-instagram';
-let projet='';
-const lier=()=>document.querySelectorAll('[data-app]').forEach(a=>{let p=a.dataset.app;if(projet&&p.startsWith('rendez-vous'))p+='&projet='+projet;a.href=APP+p+(p.includes('?')?'&':'?')+'src='+src;a.target='_blank';a.rel='noopener'});
-lier();
-// Le projet choisi suit la personne dans la réservation
-const pj=[...document.querySelectorAll('#projet button')];
-pj.forEach(b=>{b.setAttribute('aria-pressed','false');b.onclick=()=>{projet=projet===b.dataset.n?'':b.dataset.n;pj.forEach(x=>x.setAttribute('aria-pressed',x.dataset.n===projet));lier()}});
-
-// Repères du guide « Votre jardin mois par mois ». Couleur : or = saison sèche, vert = pluies, terre = cyclones, ciel = alizés.
-const M=[['Janvier','Carême','Paillez les massifs (8 à 10 cm) avant la saison sèche. Dernières plantations, en arrosant bien.','or'],
-['Février','Carême','Arrosez tôt le matin, au pied des plantes. On évite les grosses plantations.','or'],
-['Mars','Carême','Arrosez moins souvent mais en profondeur. Pas de taille sévère : la plante a besoin de ses feuilles.','or'],
-['Avril','Fin du carême','Préparez la saison : compost dans les massifs, vérification de l’arrosage.','or'],
-['Mai','Premières pluies','Le bon moment pour planter arbres et massifs. Taille préventive avant la saison cyclonique.','mousse'],
-['Juin','Début des cyclones','Allégez les branches fragiles proches de la maison. Continuez à planter.','terre'],
-['Juillet','Hivernage','Plantations et boutures. Surveillez limaces et champignons après les pluies.','mousse'],
-['Août','Hivernage','Dégagez les rigoles et l’écoulement de l’eau. Tuteurez les jeunes arbres.','mousse'],
-['Septembre','Pic cyclonique','Pas de taille. À l’alerte, rentrez pots et mobilier léger.','terre'],
-['Octobre','Hivernage','Nettoyez après les pluies : branches cassées, feuilles. On peut encore planter.','mousse'],
-['Novembre','Fin de l’hivernage','Dernière bonne période pour planter avant le carême. Engrais organique.','mousse'],
-['Décembre','Alizés','Taillez les arbustes défleuris. Préparez le paillis pour le carême.','ciel']];
-const $=i=>document.getElementById(i),fr=$('frise');
-function voir(n){$('nom').textContent=M[n][0];$('saison').textContent=M[n][1];$('conseil').textContent=M[n][2];[...fr.children].forEach((b,i)=>b.setAttribute('aria-pressed',i===n))}
-M.forEach((m,i)=>{const b=document.createElement('button');b.type='button';b.textContent=m[0][0];b.setAttribute('aria-label',m[0]);b.style.setProperty('--c','var(--'+m[3]+')');b.onclick=()=>voir(i);fr.append(b)});
-voir(new Date().getMonth());
+document.querySelectorAll('[data-app]').forEach(a=>{const p=a.dataset.app;a.href=APP+p+(p.includes('?')?'&':'?')+'src='+src;a.target='_blank';a.rel='noopener'});
 </script>
 </body>
 </html>
